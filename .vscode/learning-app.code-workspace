@@ -1,0 +1,49 @@
+{
+  "folders": [
+    {
+      "name": "root",
+      "path": ".."
+    },
+    {
+      "name": "frontend",
+      "path": "../frontend",
+      "settings": {
+        "typescript.tsdk": "node_modules/typescript/lib",
+        "typescript.enablePromptUseWorkspaceTsdk": true
+      }
+    },
+    {
+      "name": "backend",
+      "path": "../backend",
+      "settings": {
+        "intelephense.environment.phpVersion": "8.2",
+        "intelephense.files.maxSize": 5000000
+      }
+    },
+    {
+      "name": ".vscode",
+      "path": "../.vscode"
+    },
+    {
+      "name": "Doc",
+      "path": "../Doc"
+    }
+  ],
+  "settings": {
+    // グローバル設定（全フォルダに適用）
+    "typescript.enablePromptUseWorkspaceTsdk": true,
+    "typescript.preferences.useAliasesForRenames": false,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "explicit"
+    },
+    "cSpell.words": [
+      "usecases",
+      "usecase",
+      "Interactor",
+      "sanctum",
+      "laravel"
+    ]
+  }
+}
